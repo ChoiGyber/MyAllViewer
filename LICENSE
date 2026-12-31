@@ -1,0 +1,83 @@
+MyAllViewer 사용권 계약 / MyAllViewer License
+
+Copyright (c) 2026 GYBER STUDIO. All rights reserved.
+
+한국어와 영어의 뜻이 다르면 한국어를 따릅니다.
+If the Korean and English texts differ, the Korean text prevails.
+
+
+[한국어]
+
+이 사용권은 MyAllViewer 1.13.0부터 적용합니다. 1.12.1까지의 버전은 배포할 때 표시한
+사용권(MIT)을 그대로 따릅니다.
+
+1. 할 수 있는 일
+   누구나 무료로 다음과 같이 쓸 수 있습니다.
+   가. 개인, 회사, 학교, 교회, 공공기관 등에서 업무를 포함한 모든 목적으로 설치하고 사용하는 일.
+       사용하는 사람과 컴퓨터의 수는 제한하지 않습니다.
+   나. 같은 조직 안에서 쓰기 위해 설치 파일을 복사하고 나누어 설치하는 일, 백업하는 일.
+   다. 공개된 소스 코드를 읽고, 자신이나 자신이 속한 조직 안에서 쓰기 위해 빌드하고 고치는 일.
+   라. 이 프로그램으로 열거나 만든 파일을 자유롭게 쓰는 일. 그 파일에는 이 사용권이 미치지 않습니다.
+   마. 공식 배포 페이지(https://gyberstudio.com/products/myallviewer/)의 주소를 알리는 일.
+
+2. 할 수 없는 일
+   저작권자가 미리 글로 허락하지 않으면 다음과 같은 일을 할 수 없습니다.
+   가. 프로그램이나 소스 코드를 팔거나, 빌려주거나, 돈을 받고 제공하는 일.
+   나. 프로그램이나 소스 코드를 고쳤는지와 상관없이 조직 밖의 사람에게 다시 배포하는 일.
+       다른 사이트에 올리는 일과 다른 제품이나 서비스에 넣어 제공하는 일을 포함합니다.
+   다. 이름과 로고를 써서 저작권자가 만들거나 보증한 다른 제품처럼 보이게 하는 일.
+   라. 저작권 표시와 이 사용권을 지우거나 바꾸는 일.
+
+3. 외부 모듈
+   함께 들어 있는 외부 모듈은 각 모듈의 사용권을 따릅니다. 이 사용권은 그 권리를 줄이지 않습니다.
+   목록과 전문은 THIRD_PARTY_NOTICES.txt에 있습니다.
+
+4. 보증과 책임
+   이 프로그램은 있는 그대로 제공하며, 법이 허용하는 범위에서 어떤 보증도 하지 않습니다.
+   저작권자는 고의나 중대한 과실이 없는 한 이 프로그램을 쓰거나 쓰지 못해 생긴 손해를 책임지지 않습니다.
+
+5. 끝나는 때
+   제2조를 어기면 이 사용권에 따른 권리가 끝납니다. 알게 된 날부터 30일 안에 바로잡으면 다시 쓸 수 있습니다.
+
+판매나 재배포 허락은 customer@gyberstudio.com 으로 문의해 주세요.
+
+
+[English]
+
+This license applies to MyAllViewer 1.13.0 and later. Versions up to 1.12.1 remain under the
+license stated when they were released (MIT).
+
+1. What you may do
+   Anyone may do the following free of charge.
+   a. Install and use the software for any purpose, including work, as an individual or in a company,
+      school, church, public body or other organization, with no limit on users or computers.
+   b. Copy the installer and install it within the same organization, and keep backups.
+   c. Read the published source code, and build and modify it for use by yourself or within your
+      own organization.
+   d. Freely use the files you open or create with the software. This license does not cover them.
+   e. Share the address of the official page (https://gyberstudio.com/products/myallviewer/).
+
+2. What you may not do
+   Without prior written permission from the copyright holder, you may not:
+   a. sell, rent or otherwise provide the software or its source code for payment;
+   b. redistribute the software or its source code, modified or not, to anyone outside your
+      organization, including by uploading it to another site or bundling it with another product
+      or service;
+   c. use the name or logo in a way that suggests another product is made or endorsed by the
+      copyright holder;
+   d. remove or change the copyright notice or this license.
+
+3. Third-party modules
+   Bundled third-party modules are governed by their own licenses, and nothing here limits the rights
+   those licenses grant. See THIRD_PARTY_NOTICES.txt for the list and full texts.
+
+4. No warranty, limited liability
+   The software is provided "as is", without warranty of any kind, to the extent permitted by law.
+   Except in cases of intent or gross negligence, the copyright holder is not liable for damages
+   arising from the use of, or inability to use, the software.
+
+5. Termination
+   Your rights under this license end if you breach section 2. They are restored if you correct the
+   breach within 30 days of becoming aware of it.
+
+For permission to sell or redistribute, contact customer@gyberstudio.com.
